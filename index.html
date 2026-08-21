@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5d2638" />
+  <title>Special for a Loved One — Puspa & Mita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div id="petals" aria-hidden="true"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/romantic-theme.wav" type="audio/wav" />
+  </audio>
+
+  <button id="musicBtn" class="music-btn" aria-label="Putar atau jeda musik">
+    <span class="music-icon">♫</span>
+    <span class="music-text">Music</span>
+  </button>
+
+  <section id="cover" class="cover">
+    <div class="cover-overlay"></div>
+    <div class="cover-card reveal">
+      <p class="eyebrow">25 • 08 • 2026</p>
+      <h1>Special for<br><span>a Loved One</span></h1>
+      <p class="cover-names">PUSPA ANDITA <span>&</span> MITA ARIANI</p>
+      <p class="cover-copy">Sebuah halaman kecil untuk kisah yang sangat berarti.</p>
+      <button id="openBtn" class="primary-btn">Buka Cerita Kita ♥</button>
+      <p class="hint">Ketuk untuk membuka & memulai musik</p>
+    </div>
+    <div class="scroll-indicator">scroll</div>
+  </section>
+
+  <main id="content">
+    <section class="section intro">
+      <div class="ornament">✦</div>
+      <p class="eyebrow">Our Anniversary</p>
+      <h2>25 Agustus 2026</h2>
+      <p class="lead">
+        Bukan tentang seberapa lama kita bersama, tapi tentang berapa banyak cerita,
+        tawa, sabar, rindu, dan doa yang sudah kita lalui berdua.
+      </p>
+      <div class="date-card">
+        <span id="dayName">Selasa</span>
+        <strong>25</strong>
+        <span>Agustus 2026</span>
+      </div>
+    </section>
+
+    <section class="section photo-feature">
+      <div class="feature-photo">
+        <img src="assets/photo1.jpg" alt="Puspa dan Mita" />
+        <div class="photo-caption">
+          <span>Us, always.</span>
+          <strong>Puspa & Mita</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section countdown-section">
+      <p class="eyebrow">Counting the moments</p>
+      <h2>Menuju Hari Spesial Kita</h2>
+      <div id="countdown" class="countdown">
+        <div><strong id="days">0</strong><span>Hari</span></div>
+        <div><strong id="hours">0</strong><span>Jam</span></div>
+        <div><strong id="minutes">0</strong><span>Menit</span></div>
+        <div><strong id="seconds">0</strong><span>Detik</span></div>
+      </div>
+      <p id="countdownNote" class="countdown-note">Setiap detik membawa kita lebih dekat pada hari yang kita rayakan bersama.</p>
+    </section>
+
+    <section class="section quote-section">
+      <div class="quote-card">
+        <span class="quote-mark">“</span>
+        <p>
+          Kalau nanti dunia terasa terlalu ramai, pulanglah ke aku.
+          Karena dari sekian banyak tempat, aku tetap ingin menjadi rumahmu.
+        </p>
+        <span class="signature">— untuk kamu, selalu</span>
+      </div>
+    </section>
+
+    <section class="section memories">
+      <p class="eyebrow">Our little memories</p>
+      <h2>Potongan Cerita Kita</h2>
+      <div class="gallery">
+        <figure class="memory-card tall">
+          <img src="assets/photo2.jpg" alt="Mita membawa bunga" />
+          <figcaption>
+            <span>01</span>
+            <p>Hal-hal sederhana yang membuat hari biasa terasa istimewa.</p>
+          </figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/photo3.jpg" alt="Puspa dan Mita selfie bersama" />
+          <figcaption>
+            <span>02</span>
+            <p>Tawa kecil, foto sederhana, kenangan yang tidak ingin hilang.</p>
+          </figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/photo4.jpg" alt="Puspa dalam suasana hangat" />
+          <figcaption>
+            <span>03</span>
+            <p>Dalam setiap perjalanan, semoga kita selalu memilih satu sama lain.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section promise">
+      <div class="promise-inner">
+        <p class="eyebrow">A little promise</p>
+        <h2>Untuk Kita, Hari Ini & Nanti</h2>
+        <p>
+          Terima kasih sudah tetap tinggal, bahkan ketika keadaan tidak selalu mudah.
+          Terima kasih sudah menjadi teman, pasangan, rumah, dan alasan untuk terus
+          memperbaiki diri. Semoga langkah kita selalu diberi jalan untuk berjalan
+          berdampingan, bukan hanya hari ini, tapi selama kita masih punya waktu.
+        </p>
+        <div class="heart-line"><span>♥</span></div>
+        <p class="closing">Happy Anniversary, Sayang.</p>
+        <h3>PUSPA ANDITA <span>&</span> MITA ARIANI</h3>
+        <p class="date-small">25 • 08 • 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love for our story.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
